@@ -3783,7 +3783,9 @@ body.is-resizing-vertical {
    (i.e. desktop pointer). On touch-only, they're useless. ── */
 @media (hover: none) {
   .resize-handle {
-    display: none;
+    /* Keep its grid track occupied on wide touch screens. */
+    visibility: hidden;
+    pointer-events: none;
   }
 }
 
@@ -4282,3 +4284,28 @@ body.is-resizing-vertical {
 .project-card-link:hover { text-decoration: underline; }
 .project-card-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .roadmap-react-projects { margin-top: 32px; }
+
+/* Visible in every lesson step, including the compact practice header. */
+.lesson-training-link {
+  display: inline-flex;
+  flex-shrink: 0;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+.lesson-training-link:focus-visible {
+  outline: 2px solid var(--accent, #e8b45a);
+  outline-offset: 3px;
+}
+
+/* Project cards have one native link covering their full visible area. */
+.project-card--linked { position: relative; }
+.project-card--linked .project-card-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.project-card--linked:hover, .project-card--linked:focus-within { border-color: var(--accent); }
+.project-card--linked:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+.check-summary { margin: 12px 16px; line-height: 1.5; overflow-wrap: anywhere; }
+.quiz-option:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Quiz/practice cell padding belongs to the link, so its edges open that step. */
+.topic-lessons-td--unit { padding: 0; }
+.topic-lessons-td--unit .topic-lessons-dot-link { border-radius: 0; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; padding: 12px; box-sizing: border-box; }
+.topic-lessons-dot-link:focus-visible, .topic-lessons-link:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }

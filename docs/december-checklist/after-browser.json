@@ -1,0 +1,166 @@
+{
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.47",
+    "revision": "@1d17a2e2ee147bb7d6ae2ab6abdb3a2510c17775",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.19"
+  },
+  "os": "Linux x86_64",
+  "navigation": [
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 424,
+      "y": 92,
+      "width": 1440,
+      "overflow": 0,
+      "step": "theory",
+      "keyboardEnter": true
+    },
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 424,
+      "y": 92,
+      "width": 1440,
+      "overflow": 0,
+      "step": "quiz",
+      "keyboardEnter": true
+    },
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 20,
+      "y": 67.1875,
+      "width": 1440,
+      "overflow": 0,
+      "step": "exercise",
+      "keyboardEnter": true
+    },
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 13.59375,
+      "y": 88.1875,
+      "width": 390,
+      "overflow": 0,
+      "step": "theory",
+      "keyboardEnter": true
+    },
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 13.59375,
+      "y": 88.1875,
+      "width": 390,
+      "overflow": 0,
+      "step": "quiz",
+      "keyboardEnter": true
+    },
+    {
+      "href": "/app/roadmaps/frontend-bootcamp",
+      "visible": true,
+      "x": 20.796875,
+      "y": 79.375,
+      "width": 390,
+      "overflow": 0,
+      "step": "exercise",
+      "keyboardEnter": true
+    }
+  ],
+  "paste": [
+    {
+      "shortcut": "Ctrl+V",
+      "text": "const bird = \"Птица\";\nconsole.log(bird);\n// multiline paste",
+      "pasted": "const bird = \"Птица\";\nconsole.log(bird);\n// multiline paste",
+      "match": true
+    },
+    {
+      "selectionReplacement": true,
+      "undo": true
+    }
+  ],
+  "projects": [
+    {
+      "name": "TextMaster-CLI",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=TextMaster-CLI&assignment=TextMaster-CLI"
+    },
+    {
+      "name": "Recipe-Builder",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Recipe-Builder&assignment=Recipe-Builder"
+    },
+    {
+      "name": "Product-Catalog",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Product-Catalog&assignment=Product-Catalog"
+    },
+    {
+      "name": "Data-Processor-Data-Pipeline",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Data-Processor-Data-Pipeline&assignment=Data-Processor-Data-Pipeline"
+    },
+    {
+      "name": "GitHub-Repo-Viewer",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=GitHub-Repo-Viewer&assignment=GitHub-Repo-Viewer"
+    },
+    {
+      "name": "mini-YouTube-Comments",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=mini-YouTube-Comments&assignment=mini-YouTube-Comments"
+    },
+    {
+      "name": "React-Counter",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Counter&assignment=React-Counter"
+    },
+    {
+      "name": "React-Accordion",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Accordion&assignment=React-Accordion"
+    },
+    {
+      "name": "React-Tabs",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Tabs&assignment=React-Tabs"
+    },
+    {
+      "name": "React-User-Cards",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-User-Cards&assignment=React-User-Cards"
+    },
+    {
+      "name": "React-Todo",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Todo&assignment=React-Todo"
+    },
+    {
+      "name": "React-Timer",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Timer&assignment=React-Timer"
+    },
+    {
+      "name": "React-Form-Validation",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Form-Validation&assignment=React-Form-Validation"
+    },
+    {
+      "name": "React-Todo",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Todo&assignment=React-Todo"
+    },
+    {
+      "name": "React-Router-App",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Router-App&assignment=React-Router-App"
+    },
+    {
+      "name": "React-Movie-App",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Movie-App&assignment=React-Movie-App"
+    },
+    {
+      "name": "RHF-Forms",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=RHF-Forms&assignment=RHF-Forms"
+    },
+    {
+      "name": "TS-Playground",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=TS-Playground&assignment=TS-Playground"
+    },
+    {
+      "name": "RTK-App",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=RTK-App&assignment=RTK-App"
+    },
+    {
+      "name": "Rick-And-Morty-React",
+      "url": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Rick-And-Morty-React&assignment=Rick-And-Morty-React"
+    }
+  ]
+}

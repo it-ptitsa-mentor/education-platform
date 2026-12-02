@@ -1,0 +1,50 @@
+{
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/156.0.8078.47",
+    "revision": "@1d17a2e2ee147bb7d6ae2ab6abdb3a2510c17775",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "jsVersion": "15.6.75.19"
+  },
+  "os": "Linux x86_64",
+  "navigation": [
+    {
+      "visible": false,
+      "width": 1440,
+      "overflow": 0,
+      "step": "theory"
+    },
+    {
+      "visible": false,
+      "width": 1440,
+      "overflow": 0,
+      "step": "quiz"
+    },
+    {
+      "visible": false,
+      "width": 1440,
+      "overflow": 0,
+      "step": "exercise"
+    },
+    {
+      "visible": false,
+      "width": 390,
+      "overflow": 0,
+      "step": "theory"
+    },
+    {
+      "visible": false,
+      "width": 390,
+      "overflow": 0,
+      "step": "quiz"
+    },
+    {
+      "visible": false,
+      "width": 390,
+      "overflow": 0,
+      "step": "exercise"
+    }
+  ],
+  "paste": [],
+  "projects": []
+}

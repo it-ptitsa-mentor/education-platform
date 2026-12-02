@@ -85,3 +85,13 @@ it("keeps exercises without references to their editable files", () => {
   expect(screen.queryByText("read-only")).not.toBeInTheDocument();
   expect(screen.getByLabelText("Test editor")).not.toHaveAttribute("readonly");
 });
+
+
+it("does not announce success when a failed check has no logs", () => {
+  const exercise: ExerciseDetail = { slug: "ex", title: "Test", language: "javascript", filesToOpen: ["a.js"], files: { "a.js": "" }, readme: "" };
+  render(<MemoryRouter><ExerciseWorkspace exercise={exercise} files={exercise.files} activeFile="a.js"
+    onActiveFileChange={vi.fn()} onFileChange={vi.fn()}
+    result={{ passed: false, exitCode: 1, stdout: "", stderr: "" }} /></MemoryRouter>);
+  expect(screen.getByRole("status")).toHaveTextContent("Проверка не пройдена");
+  expect(screen.queryByText(/All tests passed/)).not.toBeInTheDocument();
+});

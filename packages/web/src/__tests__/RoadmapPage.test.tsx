@@ -127,11 +127,11 @@ describe("RoadmapPage", () => {
       const week = bootcamp.phases.flatMap((phase) => phase.weeks).find((w) => w.week === i + 1)!;
       const project = (bootcamp as Roadmap).nodes[week.projectIds[0]];
       expect(within(mod as HTMLElement).getByText(project.label)).toBeInTheDocument();
-      expect(within(mod as HTMLElement).getByRole("link", { name: "Открыть задание →" }))
+      expect(within(mod as HTMLElement).getByRole("link", { name: /Открыть задание .*неделя/ }))
         .toHaveAttribute("href", project.classroomUrl);
     });
     const react = screen.getByRole("region", { name: "Проекты React-фазы" });
-    const links = within(react).getAllByRole("link", { name: "Открыть задание →" });
+    const links = within(react).getAllByRole("link", { name: /Открыть задание .*неделя/ });
     expect(links).toHaveLength(14);
     links.forEach((link) => {
       expect(link).toHaveAttribute("target", "_blank");
@@ -139,6 +139,18 @@ describe("RoadmapPage", () => {
     });
     expect(within(react).getByText("Проект W16")).toBeInTheDocument();
     expect(within(react).queryByText("Проект W6")).not.toBeInTheDocument();
+  });
+
+  it("каждый проект открывает форму выдачи именно своего задания", () => {
+    const projects = Object.values((bootcamp as Roadmap).nodes).filter((node) => node.kind === "project");
+    expect(projects).toHaveLength(20);
+    for (const project of projects) {
+      const url = new URL(project.classroomUrl!);
+      expect(url.origin + url.pathname).toBe("https://github.com/it-ptitsa-mentor/assignment-signup/issues/new");
+      expect(url.searchParams.get("template")).toBe("assignment.yml");
+      expect(url.searchParams.get("title")).toBe(project.label);
+      expect(url.searchParams.get("assignment")).toBe(project.label);
+    }
   });
 
   it("показывает спиннер загрузки до получения данных", () => {

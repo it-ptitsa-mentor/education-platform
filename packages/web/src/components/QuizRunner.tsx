@@ -216,11 +216,11 @@ export const QuizRunner = ({ slug, embedded = false, onPassed }: QuizRunnerProps
       )}
 
       {quiz && isResults && result && !checking && (
-        <div className="quiz-results">
+        <div className="quiz-results" role="status" aria-live="polite">
           <div
             className={`quiz-results-summary ${result.passed ? "is-passed" : "is-failed"}`}
           >
-            <span className="quiz-results-label">{result.passed ? "OK" : "FAIL"}</span>
+            <span className="quiz-results-label">{result.passed ? "Квиз пройден" : "Есть ошибки — проверьте ответы ниже"}</span>
             <p className="quiz-results-score">
               {result.score} / {result.total}
             </p>
