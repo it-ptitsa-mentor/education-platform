@@ -85,7 +85,7 @@ export const roadmapNodePath = (roadmapId: string, nodeId: string): string =>
 
 export const loadRoadmapCatalog = async (): Promise<RoadmapCatalog> => {
   if (catalogCache) return catalogCache;
-  const res = await fetch(`${base}roadmap/catalog.json`);
+  const res = await fetch(`${base}roadmap/catalog.json`, { cache: "no-cache" });
   if (!res.ok) throw new Error("Не удалось загрузить каталог роадмапов");
   catalogCache = (await res.json()) as RoadmapCatalog;
   return catalogCache;
@@ -111,7 +111,7 @@ export const findCatalogRoadmap = (
 export const loadRoadmap = async (roadmapId: string): Promise<Roadmap> => {
   const cached = roadmapCache.get(roadmapId);
   if (cached) return cached;
-  const res = await fetch(`${base}roadmap/${roadmapId}.json`);
+  const res = await fetch(`${base}roadmap/${roadmapId}.json`, { cache: "no-cache" });
   if (!res.ok) throw new Error("Не удалось загрузить роадмап");
   const roadmap = (await res.json()) as Roadmap;
   roadmapCache.set(roadmapId, roadmap);
