@@ -405,6 +405,9 @@ export const ExerciseWorkspace = ({
               }}
               options={{
                 fontFamily: "'IBM Plex Mono', monospace",
+                // Use Monaco's established native clipboard path instead of the
+                // experimental EditContext input (keyboard paste regressions).
+                editContext: false,
                 fontSize: 14,
                 lineHeight: 22,
                 fontLigatures: true,
@@ -501,21 +504,28 @@ export const ExerciseWorkspace = ({
                   <span className="panel-kicker">03 · OUTPUT</span>
                   <h3>Test Runner</h3>
                 </div>
-                {result && (
+                {result && !checking && (
                   <span
                     className={`status-pill ${result.passed ? "pass" : "fail"}`}
                   >
                     <span className="status-dot" aria-hidden />
-                    {result.passed ? "PASS" : "FAIL"}
+                    {result.passed ? "Пройдено" : "Не пройдено"}
                   </span>
                 )}
               </div>
+              <p className="check-summary" role="status" aria-live="polite">
+                {checking ? "Проверяем решение…" : result
+                  ? result.passed
+                    ? "Проверка пройдена. Можно переходить дальше."
+                    : "Проверка не пройдена. Исправьте решение и запустите проверку снова."
+                  : "Решение ещё не проверено."}
+              </p>
               <pre
                 className={`output-log ${result ? (result.passed ? "is-pass" : "is-fail") : ""}`}
               >
-                {result
+                {checking ? "Проверяем решение…" : result
                   ? [result.stdout, result.stderr].filter(Boolean).join("\n") ||
-                    "All tests passed — no output."
+                    (result.passed ? "Все тесты пройдены. Дополнительного вывода нет." : "Проверка завершилась без подробностей. Попробуйте ещё раз; если ошибка повторится, сообщите куратору.")
                   : (
                     <>
                       {"Нажмите «Запустить», чтобы проверить решение"}

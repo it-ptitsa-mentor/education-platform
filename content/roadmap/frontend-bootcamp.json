@@ -1618,7 +1618,7 @@
       "label": "TextMaster-CLI",
       "description": "Дедлайн: конец недели 1. Фаза 1: CLI и JS-фундамент. Консольное приложение с набором текстовых команд: hello, upper, cut, stats, check, math, repeat и quit. Парсинг ввода в main.js, модульная структура src/commands/. Закрепляет базовый JS — работу со строками, циклами, условиями и обработку невалидных входов. Источник правды — тесты в __tests__/commands.test.js.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/6zMHNA7Z",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=TextMaster-CLI&assignment=TextMaster-CLI",
       "courseTopic": null
     },
     "CsRO6NzhdlMXvKTJUsnXT": {
@@ -1626,7 +1626,7 @@
       "label": "Recipe-Builder",
       "description": "Дедлайн: конец недели 2. Фаза 1: CLI и JS-фундамент. CLI-приложение для управления списком ингредиентов: add, remove, replace, exists, list, find, stringify, unique, sort, merge и undo с историей изменений. Закрепляет иммутабельность входных массивов, чистые функции и работу с историей состояний. Источник правды — тесты в __tests__/repo.test.js.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/8I5Dxv44",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Recipe-Builder&assignment=Recipe-Builder",
       "courseTopic": null
     },
     "Uto4ex6FpBUav82tZqcW-": {
@@ -1634,7 +1634,7 @@
       "label": "Product-Catalog",
       "description": "Дедлайн: конец недели 3. Фаза 1: CLI и JS-фундамент. Набор чистых функций для работы с каталогом товаров: addProduct, removeProduct, updateProduct, getProduct, hasProduct, listProducts, filterByCategory, searchByName, mergeCatalogs, cloneCatalog с глубокой копией. Без UI и без DOM — фокус на работе с объектами, вложенными структурами и иммутабельности. Источник правды — тесты в __tests__/.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/zdWF3kFk",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Product-Catalog&assignment=Product-Catalog",
       "courseTopic": null
     },
     "qJ9RkaAsHTTrVLU5BESqt": {
@@ -1642,7 +1642,7 @@
       "label": "Data-Processor-Data-Pipeline",
       "description": "Дедлайн: конец недели 4. Фаза 2: Web и DOM. Конвейер обработки данных товаров на чистых функциях: композиция через pipe, фильтры filterByCategory и filterInStock, мапперы mapToNames и mapToPriceWithTax, агрегации sumPrices и groupByCategory, итоговая сборка готовых пайплайнов в processors.js. Закрепляет функциональный стиль (map/filter/reduce/pipe), чистые функции и иммутабельность.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/lzOc3xLK",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Data-Processor-Data-Pipeline&assignment=Data-Processor-Data-Pipeline",
       "courseTopic": null
     },
     "0IthBqe8B_TcwHr1PpD_H": {
@@ -1650,7 +1650,7 @@
       "label": "GitHub-Repo-Viewer",
       "description": "Дедлайн: конец недели 5. Фаза 2: Web и DOM. Веб-приложение без фреймворков для просмотра публичных репозиториев GitHub: fetchUserRepos с обработкой 404 и сетевых ошибок, sortRepos и filterRepos без мутаций, рендер карточек через DOM API (без innerHTML), состояния loading/error/empty/success. Закрепляет fetch, async/await и работу с реальным HTTP API.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/SB1iRdLJ",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=GitHub-Repo-Viewer&assignment=GitHub-Repo-Viewer",
       "courseTopic": null
     },
     "oGBm1GfNcWNpMkR3fZRYo": {
@@ -1658,7 +1658,7 @@
       "label": "mini-YouTube-Comments",
       "description": "Дедлайн: конец недели 6. Фаза 2: Web и DOM. Упрощённый виджет комментариев на ванильном JS: createComment и createReply с дефолтными полями, likeComment и deleteComment с иммутабельными операциями, renderComment и renderReply через DOM API, синхронизация данных и DOM в main.js. Закрепляет DOM, делегирование событий и работу с вложенными структурами данных.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/aKropKl9",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=mini-YouTube-Comments&assignment=mini-YouTube-Comments",
       "courseTopic": null
     },
     "OlITR86htg30B0toXde2m": {
@@ -1666,7 +1666,7 @@
       "label": "React-Counter",
       "description": "W7. useState, onClick, условный рендеринг. Счётчик +1/−1/Reset, не ниже 0, цвет числа. Шаблон Classroom. Lamkov React §1.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/dwVgaTsK",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Counter&assignment=React-Counter",
       "courseTopic": null
     },
     "M7bpzjZUt5fyNGTFC6XPF": {
@@ -1674,7 +1674,7 @@
       "label": "React-Accordion",
       "description": "W7. props, children, map, условный рендеринг. Accordion по массиву { title, content }. Lamkov §1.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/y84aAS5T",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Accordion&assignment=React-Accordion",
       "courseTopic": null
     },
     "Flk0VD7JievPXTRlKyEbe": {
@@ -1682,7 +1682,7 @@
       "label": "React-Tabs",
       "description": "W8. Tabs, активный таб, props children. Lamkov §2.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/aZP91FGP",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Tabs&assignment=React-Tabs",
       "courseTopic": null
     },
     "Iu8fM3AfYrs80i2VCit4K": {
@@ -1690,7 +1690,7 @@
       "label": "React-User-Cards",
       "description": "W8. UserCard, фильтр по профессии, поиск по имени, derived state. Lamkov §2.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/D66ROlHE",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-User-Cards&assignment=React-User-Cards",
       "courseTopic": null
     },
     "4XtAdDTFUBXrBx82QuRV9": {
@@ -1698,7 +1698,7 @@
       "label": "React-Todo",
       "description": "W8. Тот же репозиторий, что на W10: todo в памяти (controlled input, фильтры, keys). Lamkov §2.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/SjdA3T1I",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Todo&assignment=React-Todo",
       "courseTopic": null
     },
     "AMcDRZurA-Nm2mfQ0yzvm": {
@@ -1706,7 +1706,7 @@
       "label": "React-Timer",
       "description": "W9. useEffect, useRef, cleanup, setInterval, секундомер, localStorage. Lamkov §3.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/DA8tFNow",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Timer&assignment=React-Timer",
       "courseTopic": null
     },
     "P9bMR4WzZAr6YIbGDNMec": {
@@ -1714,7 +1714,7 @@
       "label": "React-Form-Validation",
       "description": "W9. Ручная валидация формы регистрации, controlled inputs, disabled submit. Lamkov §6.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/IHIaqo-_",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Form-Validation&assignment=React-Form-Validation",
       "courseTopic": null
     },
     "SjeCW_Tz2pP8AKV-4BWa0": {
@@ -1722,7 +1722,7 @@
       "label": "React-Todo",
       "description": "W10. Тот же репозиторий, что на W8: json-server, fetch CRUD, loading/error. Lamkov §6.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/SjdA3T1I",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Todo&assignment=React-Todo",
       "courseTopic": null
     },
     "in4qKYUAK5FHrnfyii2QN": {
@@ -1730,7 +1730,7 @@
       "label": "React-Router-App",
       "description": "W11. React Router: страницы, Link, useParams, nested routes, 404. Lamkov §7.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/s8qFfzRx",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Router-App&assignment=React-Router-App",
       "courseTopic": null
     },
     "cshRf7gBul5HjXXKAasE0": {
@@ -1738,7 +1738,7 @@
       "label": "React-Movie-App",
       "description": "W12. Первый Vite с нуля: Router, Context (избранное, тема), OMDb API, custom hooks, memo, деплой GH Pages. README — шпаргалка Vite. Lamkov §4–8.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/0RbcOkV0",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=React-Movie-App&assignment=React-Movie-App",
       "courseTopic": null
     },
     "cj3zrOipuIYieDKjjvBSY": {
@@ -1746,7 +1746,7 @@
       "label": "RHF-Forms",
       "description": "W13. React Hook Form + Zod, сравнение с ручной формой W9, useFieldArray. react-hook-form.com, zod.dev.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/eCYRCYfs",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=RHF-Forms&assignment=RHF-Forms",
       "courseTopic": null
     },
     "Hh7OC0RBqaqTljqrIFeZu": {
@@ -1754,7 +1754,7 @@
       "label": "TS-Playground",
       "description": "W14. Миграция React-Todo (W8–W10) на TypeScript: props, useState<T>, события, типы API. Buildin TS.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/vYCB-Mst",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=TS-Playground&assignment=TS-Playground",
       "courseTopic": null
     },
     "Ba6ZgSTdbiTK3TG-_MVNe": {
@@ -1762,7 +1762,7 @@
       "label": "RTK-App",
       "description": "W15. Redux Toolkit: configureStore, createSlice, createAsyncThunk, типизированные хуки. Закрепление перед Rick.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/m9Zs7Sm2",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=RTK-App&assignment=RTK-App",
       "courseTopic": null
     },
     "KibXRLuGu1QPFdxvCVHrd": {
@@ -1770,7 +1770,7 @@
       "label": "Rick-And-Morty-React",
       "description": "W16. Капстон (один репозиторий). Milestone v1: Router + RTK + RHF + TS + Rick API. Milestone v2: рефактор data-fetch на TanStack Query, RTK для UI/избранного, деплой Vercel.",
       "links": [],
-      "classroomUrl": "https://classroom.github.com/a/NbVjVv0q",
+      "classroomUrl": "https://github.com/it-ptitsa-mentor/assignment-signup/issues/new?template=assignment.yml&title=Rick-And-Morty-React&assignment=Rick-And-Morty-React",
       "courseTopic": null
     },
     "react-form-feedback-2026": {

@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1440,
+    "success": false,
+    "label": "Есть ошибки — проверьте ответы ниже",
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "success": true,
+    "label": "Квиз пройден",
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "success": false,
+    "label": "Есть ошибки — проверьте ответы ниже",
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "success": true,
+    "label": "Квиз пройден",
+    "overflow": 0
+  }
+]

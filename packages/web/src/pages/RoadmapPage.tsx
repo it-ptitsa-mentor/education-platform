@@ -28,14 +28,14 @@ const weekProjects = (roadmap: Roadmap, week: number): RoadmapNode[] =>
 const ProjectCards = ({ projects, week }: { projects: RoadmapNode[]; week: number }) => (
   <div className="roadmap-projects-row">
     {projects.map((project, index) => (
-      <div className="project-card" key={`${week}-${index}`}>
+      <div className={`project-card${project.classroomUrl ? " project-card--linked" : ""}`} key={`${week}-${index}`}>
         <div className="project-card-header">
           <span className="project-card-label">Проект W{week}</span>
           <h4 className="project-card-name">{project.label}</h4>
         </div>
         <p className="project-card-desc">{project.description}</p>
         {project.classroomUrl && (
-          <a href={project.classroomUrl} target="_blank" rel="noopener noreferrer" className="project-card-link">
+          <a href={project.classroomUrl} target="_blank" rel="noopener noreferrer" className="project-card-link" aria-label={`Открыть задание ${project.label}, неделя ${week} (новая вкладка)`}>
             Открыть задание →
           </a>
         )}

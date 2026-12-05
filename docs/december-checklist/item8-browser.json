@@ -1,0 +1,180 @@
+[
+  {
+    "width": 1440,
+    "cards": [
+      {
+        "name": "TextMaster-CLI",
+        "edges": true
+      },
+      {
+        "name": "Recipe-Builder",
+        "edges": true
+      },
+      {
+        "name": "Product-Catalog",
+        "edges": true
+      },
+      {
+        "name": "Data-Processor-Data-Pipeline",
+        "edges": true
+      },
+      {
+        "name": "GitHub-Repo-Viewer",
+        "edges": true
+      },
+      {
+        "name": "mini-YouTube-Comments",
+        "edges": true
+      },
+      {
+        "name": "React-Counter",
+        "edges": true
+      },
+      {
+        "name": "React-Accordion",
+        "edges": true
+      },
+      {
+        "name": "React-Tabs",
+        "edges": true
+      },
+      {
+        "name": "React-User-Cards",
+        "edges": true
+      },
+      {
+        "name": "React-Todo",
+        "edges": true
+      },
+      {
+        "name": "React-Timer",
+        "edges": true
+      },
+      {
+        "name": "React-Form-Validation",
+        "edges": true
+      },
+      {
+        "name": "React-Todo",
+        "edges": true
+      },
+      {
+        "name": "React-Router-App",
+        "edges": true
+      },
+      {
+        "name": "React-Movie-App",
+        "edges": true
+      },
+      {
+        "name": "RHF-Forms",
+        "edges": true
+      },
+      {
+        "name": "TS-Playground",
+        "edges": true
+      },
+      {
+        "name": "RTK-App",
+        "edges": true
+      },
+      {
+        "name": "Rick-And-Morty-React",
+        "edges": true
+      }
+    ],
+    "quizCell": "/app/learn/02-modul-2/01-osnovy-javascript/2/quiz",
+    "fail": "Проверка не пройдена. Исправьте решение и запустите проверку снова.",
+    "pass": "Проверка пройдена. Можно переходить дальше.",
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "cards": [
+      {
+        "name": "TextMaster-CLI",
+        "edges": true
+      },
+      {
+        "name": "Recipe-Builder",
+        "edges": true
+      },
+      {
+        "name": "Product-Catalog",
+        "edges": true
+      },
+      {
+        "name": "Data-Processor-Data-Pipeline",
+        "edges": true
+      },
+      {
+        "name": "GitHub-Repo-Viewer",
+        "edges": true
+      },
+      {
+        "name": "mini-YouTube-Comments",
+        "edges": true
+      },
+      {
+        "name": "React-Counter",
+        "edges": true
+      },
+      {
+        "name": "React-Accordion",
+        "edges": true
+      },
+      {
+        "name": "React-Tabs",
+        "edges": true
+      },
+      {
+        "name": "React-User-Cards",
+        "edges": true
+      },
+      {
+        "name": "React-Todo",
+        "edges": true
+      },
+      {
+        "name": "React-Timer",
+        "edges": true
+      },
+      {
+        "name": "React-Form-Validation",
+        "edges": true
+      },
+      {
+        "name": "React-Todo",
+        "edges": true
+      },
+      {
+        "name": "React-Router-App",
+        "edges": true
+      },
+      {
+        "name": "React-Movie-App",
+        "edges": true
+      },
+      {
+        "name": "RHF-Forms",
+        "edges": true
+      },
+      {
+        "name": "TS-Playground",
+        "edges": true
+      },
+      {
+        "name": "RTK-App",
+        "edges": true
+      },
+      {
+        "name": "Rick-And-Morty-React",
+        "edges": true
+      }
+    ],
+    "quizCell": "/app/learn/02-modul-2/01-osnovy-javascript/2/theory",
+    "fail": "Проверка не пройдена. Исправьте решение и запустите проверку снова.",
+    "pass": "Проверка пройдена. Можно переходить дальше.",
+    "overflow": 0
+  }
+]

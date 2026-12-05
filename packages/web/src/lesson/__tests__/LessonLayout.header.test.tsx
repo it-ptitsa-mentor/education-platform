@@ -59,6 +59,7 @@ const renderAt = async (path: string) => {
       <Routes>
         <Route path="learn/:moduleSlug/:topicSlug/:lessonIndex" element={<LessonLayout />}>
           <Route path="theory" element={<div>теория</div>} />
+          <Route path="exercise" element={<div>практика</div>} />
           <Route path="quiz" element={<QuizStub />} />
         </Route>
       </Routes>
@@ -117,5 +118,24 @@ describe("LessonLayout — кнопка шторки «Уроки»", () => {
     expect(toggle).toHaveAttribute("aria-expanded", "false");
     fireEvent.click(toggle);
     expect(toggle).toHaveAttribute("aria-expanded", "true");
+  });
+});
+
+
+describe("LessonLayout — выход к обзору обучения", () => {
+  beforeEach(() => localStorage.clear());
+
+  it.each(["theory", "quiz", "exercise"])("доступен при прямом входе в %s", async (step) => {
+    await renderAt(`/learn/html/intro/1/${step}`);
+    expect(screen.getByRole("link", { name: "← К обучению" })).toHaveAttribute(
+      "href", "/roadmaps/frontend-bootcamp",
+    );
+  });
+
+  it("ведёт к обзору курса, даже если origin содержит узел темы", async () => {
+    await renderAt("/learn/html/intro/1/exercise?from=frontend-bootcamp&fromNode=topic");
+    expect(screen.getByRole("link", { name: "← К обучению" })).toHaveAttribute(
+      "href", "/roadmaps/frontend-bootcamp",
+    );
   });
 });

@@ -42,6 +42,13 @@ export const ResizeHandle = ({
       type="button"
       className={`resize-handle resize-handle--${orientation}`}
       aria-label={label}
+      onKeyDown={(event) => {
+        const increase = orientation === "horizontal" ? "ArrowRight" : "ArrowDown";
+        const decrease = orientation === "horizontal" ? "ArrowLeft" : "ArrowUp";
+        if (event.key !== increase && event.key !== decrease) return;
+        event.preventDefault();
+        onResize(event.key === increase ? 16 : -16);
+      }}
       onMouseDown={(event) => {
         dragging.current = true;
         lastPoint.current =

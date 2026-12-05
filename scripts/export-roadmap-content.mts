@@ -4,6 +4,7 @@
  *
  * Запуск: pnpm export:roadmap-content
  */
+import { projectAssignmentUrl } from "../packages/shared/src/project-assignment.js";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -129,7 +130,7 @@ const buildNodes = (
         label: raw.label,
         description: raw.description ?? "",
         links: [],
-        classroomUrl: raw.classroomUrl,
+        classroomUrl: projectAssignmentUrl(raw.label, raw.classroomUrl),
         courseTopic: null,
       };
     }

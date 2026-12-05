@@ -14,10 +14,7 @@ import {
 } from "../lib/lesson-units";
 import { readLessonOrigin } from "../lib/lesson-origin";
 import {
-  loadRoadmap,
-  roadmapNodePath,
   roadmapPath,
-  type Roadmap,
 } from "../roadmap";
 import { LessonContext } from "./lesson-context";
 import { LessonCourseSidebar, LessonStepNavigation } from "./LessonCourseSidebar";
@@ -63,7 +60,6 @@ export const LessonLayout = () => {
   const [error, setError] = useState<string | null>(null);
   const [progressVersion, setProgressVersion] = useState(0);
   const [asideOpen, setAsideOpen] = useState(false);
-  const [originRoadmap, setOriginRoadmap] = useState<Roadmap | null>(null);
 
   useEffect(() => {
     loadCourse()
@@ -79,30 +75,8 @@ export const LessonLayout = () => {
     [location.search],
   );
 
-  useEffect(() => {
-    if (!origin) {
-      setOriginRoadmap(null);
-      return;
-    }
-    let alive = true;
-    loadRoadmap(origin.roadmapId)
-      .then((r) => alive && setOriginRoadmap(r))
-      .catch(() => alive && setOriginRoadmap(null));
-    return () => {
-      alive = false;
-    };
-  }, [origin]);
-
-  /** Куда ведёт «← Назад» из урока: свой курс, если он известен. */
-  const exitTarget = useMemo(() => {
-    if (!origin) return { to: "/", label: "Роадмап" };
-    const label = originRoadmap?.title ?? "Курс";
-    // Узел темы точнее курса — возвращаем ровно туда, откуда пришли.
-    if (origin.nodeId && originRoadmap?.nodes[origin.nodeId]) {
-      return { to: roadmapNodePath(origin.roadmapId, origin.nodeId), label };
-    }
-    return { to: roadmapPath(origin.roadmapId), label };
-  }, [origin, originRoadmap]);
+  // Always return to the course overview, including direct lesson links.
+  const trainingPath = roadmapPath(origin?.roadmapId ?? "frontend-bootcamp");
 
   const allLessons = useMemo(
     () => (course ? flattenLessons(course) : []),
@@ -239,6 +213,9 @@ export const LessonLayout = () => {
             <div
               className={`lesson-main-header${isExerciseFocus ? " lesson-main-header--compact" : ""}`}
             >
+              <Link to={trainingPath} className="btn btn-secondary lesson-training-link">
+                ← К обучению
+              </Link>
               {isExerciseFocus ? (
                 <div className="lesson-main-header-row">
                   <button
@@ -258,12 +235,6 @@ export const LessonLayout = () => {
               ) : (
                 <>
                   <div className="lesson-main-header-top">
-                    <Link
-                      to={exitTarget.to}
-                      className="lesson-nav-link lesson-nav-link--back"
-                    >
-                      ← {exitTarget.label}
-                    </Link>
                     <button
                       type="button"
                       className="lesson-aside-toggle lesson-aside-toggle--theory"
