@@ -30,7 +30,7 @@ export const LessonCourseSidebar = ({ trainingPath }: { trainingPath?: string })
     <aside className="lesson-aside" aria-label="Уроки темы">
       {trainingPath && (
         <Link to={trainingPath} className="btn btn-secondary lesson-training-link" aria-label="К обучению" title="К обучению">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z" />
           </svg>
         </Link>
