@@ -35,7 +35,10 @@ vi.mock("../../course", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../course")>()),
   loadCourse: () => Promise.resolve(course),
 }));
-vi.mock("../LessonCourseSidebar", () => ({ LessonCourseSidebar: () => null, LessonStepNavigation: () => null }));
+vi.mock("../LessonCourseSidebar", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../LessonCourseSidebar")>()),
+  LessonStepNavigation: () => null,
+}));
 
 // Шаг-заглушка: «проходит» квиз так же, как LessonQuizStep.
 const QuizStub = () => {
@@ -73,7 +76,7 @@ beforeAll(() => {
   window.scrollTo = vi.fn() as unknown as typeof window.scrollTo;
 });
 
-const continueLink = () => screen.queryByRole("link", { name: /Далее/ });
+const continueLink = () => screen.queryByRole("link", { name: /^Далее:/ });
 
 describe("LessonLayout — «Далее» в хедере после квиза", () => {
   beforeEach(() => localStorage.clear());
@@ -127,15 +130,17 @@ describe("LessonLayout — выход к обзору обучения", () => {
 
   it.each(["theory", "quiz", "exercise"])("доступен при прямом входе в %s", async (step) => {
     await renderAt(`/learn/html/intro/1/${step}`);
-    expect(screen.getByRole("link", { name: "← К обучению" })).toHaveAttribute(
-      "href", "/roadmaps/frontend-bootcamp",
-    );
+    const link = screen.getByRole("link", { name: "К обучению" });
+    expect(link).toHaveAttribute("href", "/roadmaps/frontend-bootcamp");
+    expect(link.closest("aside")).toBeInTheDocument();
+    expect(link.textContent).toBe("");
   });
 
   it("ведёт к обзору курса, даже если origin содержит узел темы", async () => {
     await renderAt("/learn/html/intro/1/exercise?from=frontend-bootcamp&fromNode=topic");
-    expect(screen.getByRole("link", { name: "← К обучению" })).toHaveAttribute(
-      "href", "/roadmaps/frontend-bootcamp",
-    );
+    const link = screen.getByRole("link", { name: "К обучению" });
+    expect(link).toHaveAttribute("href", "/roadmaps/frontend-bootcamp");
+    expect(link.closest("aside")).toBeInTheDocument();
+    expect(link.textContent).toBe("");
   });
 });

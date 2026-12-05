@@ -135,7 +135,7 @@ export const RoadmapNodePage = () => {
             target="_blank"
             rel="noreferrer"
           >
-            Открыть в Classroom
+            Открыть задание
           </a>
         )}
         {!done && (

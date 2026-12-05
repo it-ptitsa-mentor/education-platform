@@ -192,7 +192,7 @@ export const LessonLayout = () => {
           .filter(Boolean)
           .join(" ")}
       >
-        <LessonCourseSidebar />
+        <LessonCourseSidebar trainingPath={trainingPath} />
         {!isExerciseFocus && <LessonStepNavigation mobile />}
 
         {asideOpen && (
@@ -213,9 +213,6 @@ export const LessonLayout = () => {
             <div
               className={`lesson-main-header${isExerciseFocus ? " lesson-main-header--compact" : ""}`}
             >
-              <Link to={trainingPath} className="btn btn-secondary lesson-training-link">
-                ← К обучению
-              </Link>
               {isExerciseFocus ? (
                 <div className="lesson-main-header-row">
                   <button

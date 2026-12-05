@@ -4285,12 +4285,15 @@ body.is-resizing-vertical {
 .project-card-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .roadmap-react-projects { margin-top: 32px; }
 
-/* Visible in every lesson step, including the compact practice header. */
 .lesson-training-link {
   display: inline-flex;
   flex-shrink: 0;
+  align-self: flex-start;
+  justify-content: center;
+  width: 44px;
   min-height: 44px;
-  margin-bottom: 8px;
+  padding: 0;
+  margin-bottom: 12px;
 }
 .lesson-training-link:focus-visible {
   outline: 2px solid var(--accent, #e8b45a);
