@@ -4290,10 +4290,13 @@ body.is-resizing-vertical {
   flex-shrink: 0;
   align-self: flex-start;
   justify-content: center;
-  width: 44px;
-  min-height: 44px;
+  width: 34px;
+  min-height: 34px;
   padding: 0;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
+}
+@media (pointer: coarse) {
+  .lesson-training-link { width: 44px; min-height: 44px; }
 }
 .lesson-training-link:focus-visible {
   outline: 2px solid var(--accent, #e8b45a);
